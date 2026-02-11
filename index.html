@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="pt-Br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuickList</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles/style.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <img src="./assets/logo.png" alt="Logo QuickList" />
+    </header>
+
+    <main class="main-content">
+      <div class="main-content__title">
+        <a href="#"> ← Voltar</a>
+        <h1>Compras da semana</h1>
+      </div>
+
+      <form action="" class="list-form" id="list-form">
+        <div class="into-input">
+          <input type="text" placeholder="Adicione um novo item" id="text" />
+          <button type="submit" id="task-btn">Adicionar item</button>
+        </div>
+
+        <ul>
+          <li id="task-container">
+            <div class="list-info">
+              <label for="pao" class="custom-checkbox">
+                <input
+                  type="checkbox"
+                  name="checkbox"
+                  id="pao"
+                  class="checkbox-container"
+                />
+                <p class="list-task">Pão de Forma</p>
+              </label>
+            </div>
+
+            <button class="btn-trash">
+              <img src="./assets/icon/trash.svg" alt="" />
+            </button>
+          </li>
+
+          <li id="task-container">
+            <div class="list-info">
+              <label for="cafe" class="custom-checkbox">
+                <input
+                  type="checkbox"
+                  name="checkbox"
+                  id="cafe"
+                  class="checkbox-container"
+                />
+                <p class="list-task">Café Preto</p>
+              </label>
+            </div>
+
+            <button class="btn-trash">
+              <img src="./assets/icon/trash.svg" alt="" />
+            </button>
+          </li>
+          <li id="task-container">
+            <div class="list-info">
+              <label for="suco" class="custom-checkbox">
+                <input
+                  type="checkbox"
+                  name="checkbox"
+                  id="suco"
+                  class="checkbox-container"
+                />
+                <p class="list-task">Suco de laranja</p>
+              </label>
+            </div>
+
+            <button class="btn-trash">
+              <img src="./assets/icon/trash.svg" alt="" />
+            </button>
+          </li>
+          <li id="task-container">
+            <div class="list-info">
+              <label for="bolacha" class="custom-checkbox">
+                <input
+                  type="checkbox"
+                  name="checkbox"
+                  id="bolacha"
+                  class="checkbox-container"
+                />
+                <p class="list-task">Bolacha</p>
+              </label>
+            </div>
+
+            <button class="btn-trash">
+              <img src="./assets/icon/trash.svg" alt="" />
+            </button>
+          </li>
+        </ul>
+      </form>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

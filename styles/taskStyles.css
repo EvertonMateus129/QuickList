@@ -1,0 +1,178 @@
+
+.main-content {
+    max-width: 680px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.main-content {
+    margin-top: 40px;
+}
+
+.main-content__title {
+    margin-bottom: 20px;
+}
+
+.main-content__title a {
+    display: inline-block;
+    margin-bottom: 15px;
+    color: var(--color-brand-hover);
+}
+
+
+
+
+form ul li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.list-info {
+    display: flex;
+}
+
+.into-input {
+    display: flex;
+    margin-bottom: 30px;
+}
+
+.into-input input[type="text"] {
+    flex-grow: 1;
+    height: 40px;
+    padding: 15px;
+    border-radius: 8px;
+    border: 3px solid #d1d5db;
+    margin-right: 20px;
+    transition: all .3s;
+}
+
+
+.into-input input[type="text"]:focus{
+    border: 3px solid #a52c6b;
+    outline: none;
+}
+
+.into-input button {
+    width: 150px;
+    height: 40px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    cursor: pointer;
+    color: white;
+    background-color: #CA3884;
+    font-weight: 600;
+    transition: all .3s;
+}
+
+.into-input button:hover {
+    background-color: #a52c6b;
+}
+
+ul li {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid rgb(59, 59, 59);
+}
+
+.custom-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.custom-checkbox .checkbox-container {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 22px;
+  height: 22px;
+  border: 2px solid #cfd6e4;
+  border-radius: 5px;
+  display: grid;
+  place-items: center;
+  transition: 0.2s ease;
+}
+
+.custom-checkbox .checkbox-container:checked {
+  background-color: #e91e63;
+  border-color: #e91e63;
+}
+
+
+.custom-checkbox .checkbox-container::before {
+  content: "✓";
+  color: white;
+  font-size: 14px;
+  transform: scale(0);
+  transition: 0.2s ease;
+}
+
+.custom-checkbox .checkbox-container:checked::before {
+  transform: scale(1);
+}
+
+
+.taskEnd { 
+    opacity: 50%;
+    text-decoration: line-through;
+}
+
+
+.btn-trash {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.toast-sucess {
+    width: 420px;
+    height:80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #CA3884;
+    color: white;
+    border-radius: 5px;
+    border-bottom: 3px solid rgb(46, 46, 46);
+    position: absolute;
+    top: 80px;
+    right: 10px;
+
+}
+
+
+
+@media(max-width: 480px) {
+
+    .main-header img {
+        display: none;
+    }
+    .main-content {
+        padding: 0 16px;
+    }
+
+    .into-input {
+        display: block;
+        width: 100%;
+    }
+
+    .into-input input {
+    
+    width: 100%;
+    }
+    .into-input button {
+        box-sizing: border-box;
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .toast-sucess{
+        display: none;
+    }
+
+    
+}
